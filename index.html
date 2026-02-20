@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulsi Farsan & Dairy | The Taste of Purity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Mukta:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #ffffff; color: #333; overflow-x: hidden; }
+        .font-gujarati { font-family: 'Mukta', sans-serif; }
+        
+        /* Premium Red & White Theme Colors */
+        .bg-tulsi-lightred { background-color: #D32F2F; }
+        .text-tulsi-red { color: #D32F2F; }
+        .border-tulsi-red { border-color: #D32F2F; }
+
+        /* 3D Video Hero Overlay */
+        .hero-video-container {
+            position: relative;
+            height: 100vh;
+            width: 100%;
+            overflow: hidden;
+            background: #f8f9fa; /* Changed to light background */
+        }
+        .hero-video-container video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: 0;
+            transform: translateX(-50%) translateY(-50%);
+            object-fit: cover;
+            opacity: 0.9; /* Increased opacity for clear video visibility */
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            /* Replaced heavy red gradient with a sheer dark overlay so white text stands out */
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.6));
+            z-index: 1;
+        }
+
+        /* 3D Card Hover Effects */
+        .card-3d {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+        }
+        .card-3d:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(211, 47, 47, 0.25);
+            border-color: #D32F2F;
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            padding: 12px 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            transition: transform 0.3s;
+        }
+        .whatsapp-float:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <header class="fixed top-0 w-full z-50 bg-white shadow-md border-b-4 border-tulsi-red">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-tulsi-red text-red text-[10px] sm:text-xs md:text-sm font-bold px-3 py-2 md:px-4 rounded-full shadow-md uppercase tracking-wide border-2 border-red-200 animate-pulse">
+                    🏆 15 Years Quality
+                </div>
+            </div>
+            <div class="text-right">
+                <p class="text-[10px] md:text-xs text-gray-500 font-bold uppercase tracking-wider">Any inquiry at</p>
+                <a href="tel:9712690781" class="text-lg sm:text-xl md:text-2xl font-extrabold text-tulsi-red hover:text-red-800 transition">
+                    📞 9712690781
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-video-container flex items-center justify-center text-center mt-20">
+        <video autoplay loop muted playsinline>
+            <source src="https://image2url.com/r2/default/videos/1771509687367-6e5a00c0-787e-4b20-889e-b0e0c1a5b6b2.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="relative z-10 px-4 w-full max-w-5xl mx-auto text-white" data-aos="zoom-in" data-aos-duration="1200">
+            <h1 class="text-5xl sm:text-6xl md:text-8xl font-extrabold mb-6 tracking-tight drop-shadow-2xl">
+                Tulsi Farsan & Dairy
+            </h1>
+            <div class="w-24 md:w-32 h-1 bg-white mx-auto mb-6 rounded"></div>
+            <p class="text-2xl sm:text-3xl md:text-5xl font-light italic drop-shadow-lg">
+                "The Taste of Purity Since 2011."
+            </p>
+            <div class="mt-12">
+                <a href="#farsan" class="bg-white text-tulsi-red px-8 py-3 md:px-10 md:py-4 rounded-full font-bold text-md md:text-lg hover:bg-gray-100 transition shadow-[0_0_20px_rgba(255,255,255,0.4)]">
+                    Explore Our Menu
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="farsan" class="py-24 bg-gray-50 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-tulsi-red uppercase tracking-wider">Premium Farsan</h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-2 font-gujarati">તાજો અને સ્વાદિષ્ટ ફરસાન</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent">
+                    <img src="https://image2url.com/r2/default/images/1771417447965-3798f0af-e7f8-4aa8-9cdb-83e50d63e0ed.jpg?auto=format&fit=crop&w=500&q=80" alt="Fafda" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Fafda</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">ફાફડા</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos-delay="50">
+                    <img src="https://image2url.com/r2/default/images/1771417383711-3700d3d2-ac4b-43f9-a0bf-53fa50fd3b3e.webp?auto=format&fit=crop&w=500&q=80" alt="Jalebi" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Jalebi</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">જલેબી</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos-delay="100">
+                    <img src="https://image2url.com/r2/default/images/1771417306724-80e28e7d-3e94-4fbe-8996-ea3d18ccbf0c.jpg?auto=format&fit=crop&w=500&q=80" alt="Petis" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Petis</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">પેટીસ</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos-delay="150">
+                    <img src="https://image2url.com/r2/default/images/1771250161251-28273242-61ee-47de-a282-47c925b829a5.jpg?auto=format&fit=crop&w=500&q=80" alt="Samosa" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Samosa</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">સમોસા</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos-delay="200">
+                    <img src="https://image2url.com/r2/default/images/1771248833473-ba23e33c-ee95-4b1f-b33b-8c03061bc596.jpg?auto=format&fit=crop&w=500&q=80" alt="Khaman" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Khaman</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">ખમણ</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos-delay="250">
+                    <img src="https://image2url.com/r2/default/images/1771249240612-79b79f9d-64ec-4799-84c2-f7a0c9a8e1e1.jpg?auto=format&fit=crop&w=500&q=80" alt="Dhokla" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Dhokla</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">ઢોકળા</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos-delay="300">
+                    <img src="https://image2url.com/r2/default/images/1771249824790-04ddbe38-b61b-46e5-b882-929d0a4676a6.webp?auto=format&fit=crop&w=500&q=80" alt="Patra" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Patra</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">પાત્રા</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos-delay="350">
+                    <img src="https://image2url.com/r2/default/images/1771249898697-504c0a82-28f5-4bd7-8005-eea8883435e4.jpg?auto=format&fit=crop&w=500&q=80" alt="Patudi" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Patudi</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">પાટુડી</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white px-6 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-tulsi-red uppercase tracking-wider">Signature Sweets</h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-2 font-gujarati">શુદ્ધ ઘી ની મીઠાઈ</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos="zoom-in">
+                    <img src="https://image2url.com/r2/default/images/1771249661157-8dd5eca4-f605-44f4-8e06-7ef0ce959795.jpg?auto=format&fit=crop&w=500&q=80" alt="Kaju Katri" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Kaju Katri</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">કાજુ કતરી</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://image2url.com/r2/default/images/1771422357327-e97780c3-0b17-428b-8acb-0fe617c527fa.jpg?auto=format&fit=crop&w=500&q=80" alt="White Pheda" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">White Pheda</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">સફેદ પેંડા</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://image2url.com/r2/default/images/1771249305209-51452aa1-fc5f-45cd-a1be-895a3563b67b.jpeg?auto=format&fit=crop&w=500&q=80" alt="Motichur Ladu" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Motichur Ladu</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">મોતીચૂર લાડુ</p>
+                    </div>
+                </div>
+                <div class="card-3d bg-white rounded-2xl overflow-hidden shadow-lg border-b-4 border-transparent" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://image2url.com/r2/default/images/1771422163393-4549c1c0-edd4-4079-88b5-fd029b7d58cf.jpg?auto=format&fit=crop&w=500&q=80" alt="Thabdi Pheda" class="w-full h-56 object-cover">
+                    <div class="p-6 text-center">
+                        <h3 class="text-2xl font-bold text-gray-900">Thabdi Pheda</h3>
+                        <p class="text-xl text-tulsi-red font-gujarati font-bold mt-1">થબડી પેંડા</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-tulsi-red text-white px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 w-full" data-aos="fade-right">
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-6">Premium Dairy</h2>
+                <p class="text-lg md:text-xl opacity-90 mb-8 leading-relaxed">
+                    Indulge in our famously rich and creamy Matho. Crafted with absolute purity and the finest ingredients to give you the royal taste of Gujarat.
+                </p>
+                <div class="space-y-6">
+                    <div class="bg-white text-tulsi-red p-4 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                        <h4 class="text-xl md:text-2xl font-bold">Dry Fruits Matho</h4>
+                        <p class="font-gujarati font-bold text-lg">ડ્રાયફ્રુટ મઠો</p>
+                    </div>
+                    <div class="bg-white text-tulsi-red p-4 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+                        <h4 class="text-xl md:text-2xl font-bold">Pineapple Matho</h4>
+                        <p class="font-gujarati font-bold text-lg">પાઈનેપલ મઠો</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 w-full" data-aos="fade-left">
+                <img src="https://image2url.com/r2/default/images/1771250611980-f757aa86-1131-43b1-9596-312b212100c5.jpg?auto=format&fit=crop&w=800&q=80" alt="Fresh Dairy Matho" class="rounded-3xl shadow-2xl border-4 md:border-8 border-red-400 w-full object-cover h-[300px] md:h-[450px]">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-50 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-12" data-aos="fade-up">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg border-t-4 border-tulsi-red card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-yellow-400 text-2xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"The Dry Fruit Matho here is out of this world! I have been buying sweets from Tulsi for years, and the quality is exceptional."</p>
+                    <h4 class="font-bold text-gray-900">- Amit Patel</h4>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg border-t-4 border-tulsi-red card-3d" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-yellow-400 text-2xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"Best Fafda and Jalebi in Mota Varachha. Super clean boutique and extremely polite staff. A true premium experience."</p>
+                    <h4 class="font-bold text-gray-900">- Sneha Desai</h4>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-lg border-t-4 border-tulsi-red card-3d" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-yellow-400 text-2xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"Thabdi Pheda reminds me of my childhood. You can taste the purity of the ghee in every bite. Highly recommended!"</p>
+                    <h4 class="font-bold text-gray-900">- Rahul Sharma</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white px-6 border-t border-gray-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2 w-full" data-aos="fade-right">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-6 uppercase tracking-tight">Visit Our <span class="text-tulsi-red">Shop</span></h2>
+                <p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-8">
+                    Experience the authentic taste of Gujarat right at our storefront in Mota Varachha. Step in for freshly made Fafda, Jalebi, premium Matho, and a wide variety of pure ghee sweets. 
+                </p>
+                <div class="flex items-center gap-4 md:gap-5 border-l-4 border-tulsi-red pl-4 py-2 bg-gray-50 rounded-r-2xl">
+                    <span class="text-4xl md:text-5xl">📍</span>
+                    <div>
+                        <p class="font-extrabold text-gray-900 text-xl md:text-2xl">Mota Varachha, Surat</p>
+                        <p class="text-gray-500 font-bold mt-1 text-tulsi-red text-sm md:text-base">Open Daily | 15 Years of Trust</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:w-1/2 w-full relative" data-aos="fade-left">
+                <div class="absolute -inset-4 bg-red-100 rounded-full blur-3xl opacity-60"></div>
+                <img src="https://image2url.com/r2/default/images/1771417534280-f973b271-875a-434e-9ad5-1685a237eb4e.png?auto=format&fit=crop&w=500&q=80" alt="Tulsi Farsan Shop Front" class="relative rounded-3xl shadow-[0_20px_50px_rgba(211,47,47,0.3)] border-4 md:border-8 border-white card-3d w-full object-cover h-[300px] md:h-[450px]">
+                
+                <div class="absolute -bottom-4 -left-4 md:-bottom-8 md:-left-8 bg-tulsi-red text-white p-4 md:p-6 rounded-2xl shadow-2xl border-4 border-white">
+                    <p class="font-black text-xl md:text-2xl uppercase tracking-wider">Now Open</p>
+                    <p class="text-sm md:text-md font-bold text-red-100 mt-1">Fresh Farsan Daily</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/919712690781" target="_blank" class="whatsapp-float">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c-.003 1.396.366 2.76 1.062 3.96L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+        Chat on WhatsApp
+    </a>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 mb-12">
+            <div>
+                <h3 class="text-2xl md:text-3xl font-bold text-tulsi-red mb-4">Tulsi Farsan & Dairy</h3>
+                <p class="text-gray-400 mb-6 text-sm md:text-base">A premium Indian snack and dairy boutique with a 15-year legacy of serving pure, unadulterated quality.</p>
+                <div class="flex items-center gap-3 text-base md:text-lg mb-2">
+                    <span>📍</span>
+                    <p>Mota Varachha, Surat, Gujarat</p>
+                </div>
+                <div class="flex items-center gap-3 text-base md:text-lg">
+                    <span>📞</span>
+                    <p>9712690781</p>
+                </div>
+            </div>
+            
+            <div class="rounded-2xl overflow-hidden shadow-lg border-4 border-gray-700 h-64 w-full">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3718.784407865768!2d72.87679621493636!3d21.24036688588383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04f4fb5c0b087%3A0xb7aabd8a90da0679!2sMota%20Varachha%2C%20Surat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1689100000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        
+        <div class="text-center text-gray-500 text-xs md:text-sm border-t border-gray-800 pt-8 mt-8">
+            © 2026 Tulsi Farsan & Dairy. All rights reserved. | 15 Years of Excellence.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>
